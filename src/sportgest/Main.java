@@ -24,27 +24,26 @@ public class Main {
         pista2.disponible = true;
         Instalacion.numeroInstalaciones++;
 
-        Instalacion sala1 = new Instalacion();
-        sala1.nombre = "Sala Polivalente A";
-        sala1.tipo = "Sala polivalente";
-        sala1.precioHora = 20.0;
-        sala1.disponible = false;
+        pista2.nombre = "Pista 2";
+        pista2.tipo = "Fútbol";
+        pista2.precioHora = 20.0;
+        pista2.disponible = false;
         Instalacion.numeroInstalaciones++;
 
         System.out.println("=== Información de las instalaciones ===");
         pista1.mostrarInformacion();
         pista2.mostrarInformacion();
-        sala1.mostrarInformacion();
+        pista2.mostrarInformacion();
 
         System.out.println("Precio de Pista 1 durante 2 horas (con IVA): "
                 + pista1.calcularPrecio(2) + " €");
-        System.out.println("Precio de Pista Central durante 3 horas (con IVA): "
+        System.out.println("Precio de Pista 2 durante 3 horas (con IVA): "
                 + pista2.calcularPrecio(3) + " €");
         System.out.println();
 
-        System.out.println("Cambiamos la disponibilidad de la Sala...");
-        sala1.cambiarDisponibilidad(true);
-        sala1.mostrarInformacion();
+        System.out.println("Cambiamos la disponibilidad de la pista...");
+        pista2.cambiarDisponibilidad(true);
+        pista2.mostrarInformacion();
 
         System.out.println("Número total de instalaciones creadas: "
                 + Instalacion.getNumeroInstalaciones());
