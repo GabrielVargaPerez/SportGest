@@ -3,13 +3,46 @@ package sportgest;
 public class Instalacion {
 
     public static final double IVA = 0.21;
-
     public static int numeroInstalaciones = 0;
 
-    public String nombre;
-    public String tipo;
-    public double precioHora;
-    public boolean disponible;
+    private String nombre;
+    private String tipo;
+    private double precioHora;
+    private boolean disponible;
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getTipo() {
+        return tipo;
+    }
+
+    public double getPrecioHora() {
+        return precioHora;
+    }
+
+    public boolean isDisponible() {
+        return disponible;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void setTipo(String tipo) {
+        this.tipo = tipo;
+    }
+
+    public void setPrecioHora(double precioHora) {
+        if (precioHora >= 0) {
+            this.precioHora = precioHora;
+        }
+    }
+
+    public void setDisponible(boolean disponible) {
+        this.disponible = disponible;
+    }
 
     public void mostrarInformacion() {
         System.out.println("Nombre: " + nombre);
