@@ -3,8 +3,6 @@ package sportgest;
 public class Main {
 
     public static void main(String[] args) {
-        
-        System.out.println("=== SportGest ===");
 
         System.out.println("Número de instalaciones al inicio: "
                 + Instalacion.getNumeroInstalaciones());
@@ -18,22 +16,23 @@ public class Main {
         Instalacion.numeroInstalaciones++;
 
         Instalacion pista2 = new Instalacion();
-        pista2.nombre = "Pista Central";
+        pista2.nombre = "Pista 2";
         pista2.tipo = "Tenis";
         pista2.precioHora = 15.0;
         pista2.disponible = true;
         Instalacion.numeroInstalaciones++;
 
-        pista2.nombre = "Pista 2";
-        pista2.tipo = "Fútbol";
-        pista2.precioHora = 20.0;
-        pista2.disponible = false;
+        Instalacion pista3 = new Instalacion();
+        pista3.nombre = "Pista 3";
+        pista3.tipo = "Fútbol";
+        pista3.precioHora = 20.0;
+        pista3.disponible = false;
         Instalacion.numeroInstalaciones++;
 
         System.out.println("=== Información de las instalaciones ===");
         pista1.mostrarInformacion();
         pista2.mostrarInformacion();
-        pista2.mostrarInformacion();
+        pista3.mostrarInformacion();
 
         System.out.println("Precio de Pista 1 durante 2 horas (con IVA): "
                 + pista1.calcularPrecio(2) + " €");
@@ -41,9 +40,9 @@ public class Main {
                 + pista2.calcularPrecio(3) + " €");
         System.out.println();
 
-        System.out.println("Cambiamos la disponibilidad de la pista...");
-        pista2.cambiarDisponibilidad(true);
-        pista2.mostrarInformacion();
+        System.out.println("Cambiamos la disponibilidad de Pista 3");
+        pista3.cambiarDisponibilidad(true);
+        pista3.mostrarInformacion();
 
         System.out.println("Número total de instalaciones creadas: "
                 + Instalacion.getNumeroInstalaciones());
