@@ -1,5 +1,10 @@
 package sportgest;
 
+/** 
+ * Representa toda la instalación deportiva del centro con nombre,
+ * tipo, precio por hora y disponibilidad. 
+ */
+
 public class Instalacion {
 
     public static final double IVA = 0.21;
@@ -89,4 +94,5 @@ public class Instalacion {
     public static int getNumeroInstalaciones() {
         return numeroInstalaciones;
     }
+
 }

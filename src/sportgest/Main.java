@@ -3,8 +3,10 @@ package sportgest;
 public class Main {
 
     public static void main(String[] args) {
+        
+        System.out.println("=== SportGest ===");
 
-        System.out.println("Número de instalaciones al inicio: "
+        System.out.println("\nNúmero de instalaciones al inicio: "
                 + Instalacion.getNumeroInstalaciones());
         System.out.println();
 
@@ -30,4 +32,5 @@ public class Main {
         System.out.println("Número total de instalaciones creadas: "
                 + Instalacion.getNumeroInstalaciones());
     }
+
 }
