@@ -14,14 +14,14 @@ public class Reserva {
 
     public Reserva(String codigo, String nombreCliente, Instalacion instalacion,
             LocalDate fecha, LocalTime horaInicio, int duracion) {
-        
+
         this.codigo = codigo;
         this.nombreCliente = nombreCliente;
         this.instalacion = instalacion;
         this.fecha = fecha;
         this.horaInicio = horaInicio;
         this.duracion = duracion;
-        
+
     }
 
     public String getCodigo() {
@@ -57,7 +57,7 @@ public class Reserva {
     }
 
     public void mostrarInformacion() {
-        
+
         System.out.println("Código: " + codigo);
         System.out.println("Cliente: " + nombreCliente);
         System.out.println("Instalación: " + instalacion.getNombre() + " (" + instalacion.getTipo() + ")");
@@ -65,7 +65,27 @@ public class Reserva {
         System.out.println("Horario: " + horaInicio + " - " + getHoraFin());
         System.out.println("Precio: " + calcularPrecio() + " €");
         System.out.println("---------------------------");
+
+    }
+
+    public boolean buscarCliente(String texto) {
+        return nombreCliente.toLowerCase().contains(texto.toLowerCase());
+    }
+
+    public String getNombreClienteMayusculas() {
+        return nombreCliente.toUpperCase();
+    }
+
+    public String generarDescripcion() {
+        
+        return "RESERVA " + codigo + "\n"
+                + "Cliente: " + nombreCliente + "\n"
+                + "Instalación: " + instalacion.getNombre() 
+                + " (" + instalacion.getTipo() + ")\n"
+                + "Fecha: " + fecha + "\n"
+                + "Horario: " + horaInicio + " - " + getHoraFin() + "\n"
+                + "Precio: " + String.format("%.2f", calcularPrecio()) + " €";
     
     }
-    
+
 }

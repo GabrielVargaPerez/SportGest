@@ -6,7 +6,6 @@ import java.time.LocalTime;
 /**
  * Clase principal. Muestra información de todo el cuento.
  */
-
 public class Main {
 
     public static void main(String[] args) {
@@ -30,15 +29,18 @@ public class Main {
                 + Instalacion.getNumeroInstalaciones());
         System.out.println();
 
-        Reserva r1 = new Reserva("R001", "Antonio García", pista1,
+        Reserva r1 = new Reserva("R001", "Fernando Alonso", pista1,
                 LocalDate.of(2026, 11, 25), LocalTime.of(10, 0), 2);
 
-        Reserva r2 = new Reserva("R002", "María López", pista2,
+        Reserva r2 = new Reserva("R002", "Jesu Cristo", pista2,
                 LocalDate.of(2026, 11, 25), LocalTime.of(12, 0), 2);
 
         System.out.println("=== Reservas ===\n");
-        r1.mostrarInformacion();
-        r2.mostrarInformacion();
+        System.out.println(r1.generarDescripcion());
+        System.out.println();
+        System.out.println(r2.generarDescripcion());
+        System.out.println();
+    
     }
 
 }
