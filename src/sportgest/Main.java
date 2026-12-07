@@ -1,5 +1,8 @@
 package sportgest;
 
+import java.time.LocalDate;
+import java.time.LocalTime;
+
 /**
  * Clase principal. Muestra información de todo el cuento.
  */
@@ -7,7 +10,7 @@ package sportgest;
 public class Main {
 
     public static void main(String[] args) {
-        
+
         System.out.println("\t=== SportGest ===");
 
         System.out.println("\nNúmero de instalaciones al inicio: "
@@ -23,16 +26,19 @@ public class Main {
         pista2.mostrarInformacion();
         pista3.mostrarInformacion();
 
-        System.out.println("Precio de Pista 1 durante 2 horas (con IVA): "
-                + pista1.calcularPrecio(2) + " €");
-        System.out.println("---------------------------");
-        System.out.println("Tienen los mismos datos? " + 
-                (pista1.getNombre().equals(pista3.getNombre()) && 
-                 pista1.getPrecioHora() == pista3.getPrecioHora()));
-        System.out.println("---------------------------");
-
         System.out.println("Número total de instalaciones creadas: "
                 + Instalacion.getNumeroInstalaciones());
+        System.out.println();
+
+        Reserva r1 = new Reserva("R001", "Antonio García", pista1,
+                LocalDate.of(2026, 11, 25), LocalTime.of(10, 0), 2);
+
+        Reserva r2 = new Reserva("R002", "María López", pista2,
+                LocalDate.of(2026, 11, 25), LocalTime.of(12, 0), 2);
+
+        System.out.println("=== Reservas ===\n");
+        r1.mostrarInformacion();
+        r2.mostrarInformacion();
     }
 
 }
