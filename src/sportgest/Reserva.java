@@ -4,6 +4,9 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.LocalDateTime;
 
+/*
+ * A medias
+ */
 public class Reserva {
 
     private String codigo;
@@ -14,7 +17,7 @@ public class Reserva {
     private int duracion;
 
     public Reserva(String codigo, String nombreCliente, Instalacion instalacion,
-            LocalDate fecha, LocalTime horaInicio,int duracion) {
+            LocalDate fecha, LocalTime horaInicio, int duracion) {
 
         this.codigo = codigo;
         this.nombreCliente = nombreCliente;
@@ -61,7 +64,7 @@ public class Reserva {
 
         System.out.println("Código: " + codigo);
         System.out.println("Cliente: " + nombreCliente);
-        System.out.println("Instalación: " + instalacion.getNombre() 
+        System.out.println("Instalación: " + instalacion.getNombre()
                 + " (" + instalacion.getTipo() + ")");
         System.out.println("Fecha: " + fecha);
         System.out.println("Horario: " + horaInicio + " - " + getHoraFin());
@@ -91,12 +94,12 @@ public class Reserva {
     }
 
     public String getFechaFormateada() {
-        return fecha.getDayOfMonth() + "/" + fecha.getMonthValue() + "/" 
+        return fecha.getDayOfMonth() + "/" + fecha.getMonthValue() + "/"
                 + fecha.getYear();
     }
 
     public String getHoraFormateada() {
-        return horaInicio.getHour() + ":" + (horaInicio.getMinute() < 10 ? "0" 
+        return horaInicio.getHour() + ":" + (horaInicio.getMinute() < 10 ? "0"
                 + horaInicio.getMinute() : horaInicio.getMinute());
     }
 
@@ -109,6 +112,7 @@ public class Reserva {
     }
 
     public String cuandoEs() {
+        
         if (fecha.equals(LocalDate.now())) {
             return "Hoy";
         } else if (fecha.equals(LocalDate.now().plusDays(1))) {
@@ -116,6 +120,7 @@ public class Reserva {
         } else {
             return "Otro día";
         }
+        
     }
 
 }

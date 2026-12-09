@@ -29,10 +29,10 @@ public class Main {
                 + Instalacion.getNumeroInstalaciones());
         System.out.println();
 
-        Reserva r1 = new Reserva("R001", "Fernando Alonso", pista1,
+        Reserva r1 = new Reserva("1", "Fernando Alonso", pista1,
                 LocalDate.of(2026, 11, 25), LocalTime.of(10, 0), 2);
 
-        Reserva r2 = new Reserva("R002", "Jesu Cristo", pista2,
+        Reserva r2 = new Reserva("2", "Jesu Cristo", pista2,
                 LocalDate.of(2026, 11, 25), LocalTime.of(12, 0), 2);
 
         System.out.println("=== Reservas ===\n");
@@ -40,7 +40,13 @@ public class Main {
         System.out.println();
         System.out.println(r2.generarDescripcion());
         System.out.println();
-    
+
+        ReservaSocios rs1 = new ReservaSocios("3", "Luis Fernández", pista3,
+                LocalDate.of(2026, 11, 26), LocalTime.of(16, 0), 1, "codsocio---");
+
+        System.out.println();
+        System.out.println(rs1.generarDescripcion());
+
     }
 
 }
