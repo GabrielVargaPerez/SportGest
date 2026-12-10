@@ -85,7 +85,7 @@ public class Reserva {
 
         return "RESERVA " + codigo + "\n"
                 + "Cliente: " + nombreCliente + "\n"
-                + "Instalafión: " + instalacion.getNombre()
+                + "Instalación: " + instalacion.getNombre()
                 + " (" + instalacion.getTipo() + ")\n"
                 + "Fecha: " + fecha + "\n"
                 + "Horario: " + horaInicio + " - " + getHoraFin() + "\n"
